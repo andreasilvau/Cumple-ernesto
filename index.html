@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cumpleaños de Ernesto</title>
+<meta name="description" content="Estás invitado al cumpleaños número 6 de Ernesto. Sábado 23 de enero de 2027, 18:00.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="¡GOOOOL! Cumpleaños de Ernesto">
+<meta property="og:description" content="Estás invitado al cumpleaños número 6 de Ernesto. Sábado 23 de enero de 2027, 18:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Gochi+Hand&family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#17598a;--navy-d:#0f4268;--teal:#1d6a93;--paper:#fbf1da;--sky:#9dbfd6;--red:#e8453c;--orange:#ff7a3d;--yellow:#ffc928;--green:#2fae6b;--purple:#8e44ad}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Baloo 2",system-ui,sans-serif;color:var(--navy-d);min-height:100vh;
+  background:
+   repeating-linear-gradient(0deg,rgba(255,255,255,.22) 0 3px,transparent 3px 46px),
+   repeating-linear-gradient(90deg,rgba(255,255,255,.22) 0 3px,transparent 3px 46px),
+   linear-gradient(180deg,#2aa3df 0%,#1d6a93 55%,#17598a 100%);
+  background-attachment:fixed;overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.float{position:fixed;font-size:26px;opacity:.55;pointer-events:none;animation:drift 9s ease-in-out infinite;z-index:0}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-26px) rotate(25deg)}}
+.wrap{position:relative;z-index:1;max-width:460px;margin:0 auto;padding:22px 16px 60px}
+.card{background:var(--paper);border-radius:24px;padding:26px 18px 28px;margin-bottom:20px;border-top:8px solid var(--yellow);
+  box-shadow:0 10px 30px rgba(8,40,66,.4);text-align:center;
+  background-image:radial-gradient(rgba(120,90,40,.07) 1px,transparent 1px);background-size:5px 5px}
+.card.c2{border-top-color:var(--red)}.card.c3{border-top-color:var(--green)}.card.c4{border-top-color:var(--orange)}.card.c5{border-top-color:var(--purple)}
+h1{font-family:"Bowlby One",sans-serif;font-weight:400;font-size:clamp(50px,16vw,80px);line-height:1;margin:4px 0 2px;display:flex;justify-content:center;align-items:center;letter-spacing:-1px}
+h1 span{display:inline-block;animation:pop 2.4s ease-in-out infinite;text-shadow:0 3px 0 rgba(15,66,104,.25)}
+h1 span:nth-child(2){animation-delay:.15s}h1 span:nth-child(3){animation-delay:.3s}h1 span:nth-child(5){animation-delay:.6s}h1 span:nth-child(6){animation-delay:.75s}
+h1 svg{width:.9em;height:.9em;margin:0 -2px;animation:roll 4s linear infinite}
+@keyframes pop{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px) rotate(-3deg)}}
+@keyframes roll{to{transform:rotate(360deg)}}
+.sub{font-family:"Gochi Hand",cursive;font-size:30px;color:var(--red);margin:4px 0 6px}
+.hint{font-size:14px;font-weight:700;color:var(--navy);margin:0 0 4px;opacity:.85}
+/* escena de patada */
+.pitch{position:relative;height:200px;margin:4px -6px 8px;border-radius:18px;overflow:hidden;
+  background:linear-gradient(180deg,#8fd3f4 0%,#c9ecfb 55%,#3bb273 55%,#2fae6b 100%)}
+.pitch::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 34px,transparent 34px 68px)}
+.sun{position:absolute;top:10px;left:14px;width:36px;height:36px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 8px rgba(255,201,40,.35)}
+.goalpost{position:absolute;right:6px;bottom:38px;width:96px;height:78px;border:4px solid #fff;border-bottom:0;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.7) 0 2px,transparent 2px 10px),repeating-linear-gradient(90deg,rgba(255,255,255,.7) 0 2px,transparent 2px 10px);z-index:2}
+.striker{position:absolute;left:4px;bottom:22px;width:96px;z-index:3}
+.striker.kick{animation:kickb .5s ease-out}
+@keyframes kickb{40%{transform:rotate(-8deg) translateX(10px)}}
+#ball1{position:absolute;left:88px;bottom:30px;width:38px;height:38px;cursor:pointer;z-index:4;border:0;padding:0;background:none;animation:bounce 1.2s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-8px)}}
+#ball1 svg{width:100%;height:100%;display:block}
+#gooal{position:absolute;left:50%;top:34%;transform:translate(-50%,-50%) scale(0);font-family:"Bowlby One",sans-serif;font-size:44px;color:var(--red);
+  -webkit-text-stroke:2px #fff;text-shadow:0 4px 0 var(--navy-d);z-index:6;pointer-events:none;white-space:nowrap}
+#gooal.show{animation:gpop 1.3s ease-out}
+@keyframes gpop{0%{transform:translate(-50%,-50%) scale(0) rotate(-12deg)}25%{transform:translate(-50%,-50%) scale(1.15) rotate(4deg)}75%{transform:translate(-50%,-50%) scale(1) rotate(-2deg);opacity:1}100%{transform:translate(-50%,-50%) scale(1.1);opacity:0}}
+.score{font-weight:700;margin:2px 0 10px}
+.score b{display:inline-block;min-width:1.4em;background:var(--navy);color:#fff;border-radius:10px;padding:0 8px}
+/* equipo */
+.team{display:flex;align-items:flex-end;justify-content:center;gap:2px;margin:12px -8px 4px}
+.kid{position:relative;flex:1;max-width:92px;cursor:pointer;border:0;background:none;padding:0;animation:bob 1.6s ease-in-out infinite}
+.kid:nth-child(2){animation-delay:.25s}.kid:nth-child(3){animation-delay:.5s}.kid:nth-child(4){animation-delay:.75s}.kid:nth-child(5){animation-delay:1s}
+.kid.star{max-width:116px}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+#rays{position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;background:repeating-conic-gradient(from 0deg at 50% 45%,rgba(255,255,255,.75) 0 3deg,transparent 3deg 10deg)}
+#rays.show{animation:rays .9s ease-out}
+@keyframes rays{0%{opacity:0;transform:scale(.6)}25%{opacity:1}100%{opacity:0;transform:scale(1.5) rotate(12deg)}}
+.kid svg{width:100%;height:auto;display:block;overflow:visible}
+.kid.jump{animation:jump .7s ease-out}
+@keyframes bob{50%{transform:translateY(-5px)}}
+@keyframes jump{30%{transform:translateY(-34px) rotate(-6deg)}60%{transform:translateY(0)}75%{transform:translateY(-9px)}}
+.bubble{position:absolute;left:50%;bottom:100%;transform:translateX(-50%) scale(0);transform-origin:bottom;background:#fff;color:var(--navy-d);font:700 14px "Baloo 2";padding:4px 10px;border-radius:12px;white-space:nowrap;box-shadow:0 3px 8px rgba(0,0,0,.2);transition:transform .2s}
+.bubble.on{transform:translateX(-50%) scale(1)}
+.name{display:block;white-space:nowrap;font:700 13px "Baloo 2";color:var(--navy);margin-top:-2px}
+.lead{font-weight:700;font-size:19px;line-height:1.35;margin:10px 0 6px}
+.lead b{color:var(--red)}
+.when{font-weight:700;font-size:20px;margin:14px 0 2px;color:var(--navy)}
+.where{font-weight:700;font-size:19px;margin:0}
+.addr{margin:2px 0 0;font-size:16px;opacity:.85}
+.cta{font-family:"Gochi Hand",cursive;font-size:28px;color:var(--orange);margin:14px 0 0}
+h2{font-family:"Bowlby One",sans-serif;font-weight:400;color:var(--navy);font-size:24px;margin:0 0 12px}
+.count{display:flex;justify-content:center;gap:10px}
+.count div{border-radius:14px;padding:10px 4px;min-width:76px;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.count div:nth-child(1){background:var(--red)}.count div:nth-child(2){background:var(--orange)}.count div:nth-child(3){background:var(--green)}
+.count strong{display:block;font-family:"Bowlby One",sans-serif;font-weight:400;font-size:32px;line-height:1.1}
+.count span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.92}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 17px "Baloo 2",sans-serif;text-decoration:none;
+  background:var(--navy);color:#fff;padding:11px 20px;border-radius:999px;margin:5px 4px;box-shadow:0 4px 0 var(--navy-d);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--navy-d)}
+.btn.alt{background:#fff;color:var(--navy);box-shadow:0 4px 0 var(--sky),inset 0 0 0 2px var(--navy)}
+.btn.green{background:var(--green);box-shadow:0 4px 0 #1d7e4b}
+.btn.red{background:var(--red);box-shadow:0 4px 0 #a82a23}
+.btn[aria-pressed="true"]{outline:4px solid var(--yellow)}
+.field{width:100%;font:500 17px "Baloo 2",sans-serif;color:var(--navy-d);background:#fff;border:2px solid var(--sky);border-radius:14px;padding:10px 14px;margin:6px 0;outline:none}
+.field:focus{border-color:var(--orange)}
+.muted{font-size:14px;opacity:.75;margin:8px 0 0}
+.out{min-height:1.4em;font-weight:700;margin-top:8px}
+.out a{color:var(--green)}
+/* penales */
+.goal{position:relative;height:150px;margin:8px 10px 0;border:5px solid var(--navy);border-bottom:0;border-radius:6px 6px 0 0;overflow:hidden;
+  background:repeating-linear-gradient(0deg,rgba(23,89,138,.25) 0 2px,transparent 2px 12px),repeating-linear-gradient(90deg,rgba(23,89,138,.25) 0 2px,transparent 2px 12px),#e6f4fb}
+.zones{position:absolute;inset:0;display:flex;z-index:3}
+.zones button{flex:1;border:0;background:transparent;cursor:pointer;font:700 13px "Baloo 2";color:var(--navy);padding-bottom:6px;display:flex;align-items:flex-end;justify-content:center}
+.zones button:hover{background:rgba(255,201,40,.35)}
+.zones button:disabled{cursor:default;background:transparent}
+.keeper{position:absolute;bottom:0;left:50%;width:62px;transform:translateX(-50%);transition:left .35s ease-out,transform .35s ease-out;z-index:1}
+.keeper svg{width:100%;display:block}
+.pball{position:absolute;bottom:-50px;left:50%;width:32px;height:32px;margin-left:-16px;z-index:2}
+.pball svg{width:100%;height:100%;display:block}
+.grass{height:22px;margin:0 6px;border-radius:0 0 12px 12px;background:var(--green)}
+/* playlist */
+.pl{display:flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:16px;padding:12px 14px;text-align:left;margin-bottom:12px}
+.pl .disc{width:46px;height:46px;flex:none;border-radius:50%;background:conic-gradient(var(--yellow) 0 25%,var(--red) 0 50%,var(--green) 0 75%,var(--orange) 0);animation:roll 4s linear infinite}
+.pl b{display:block;font-size:18px}.pl small{opacity:.85}
+footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
+
+.cromos{display:flex;gap:10px;justify-content:center;align-items:flex-end;margin:14px -6px 4px}
+.cr{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#fff;border:3px solid #fff;box-shadow:0 8px 18px rgba(15,66,104,.35);cursor:pointer;transition:transform .25s}
+.cr img{display:block;width:100%;height:auto}
+.cr1{width:38%;transform:rotate(-3deg)}.cr2{width:30%;transform:rotate(2deg)}.cr3{width:30%;transform:rotate(-2deg)}
+.cr:hover{transform:scale(1.04) rotate(0)}
+.cr figcaption{position:absolute;left:0;right:0;bottom:0;background:#17598a;color:#fff;padding:5px 6px 6px;border-top:3px solid #ffc928;line-height:1.1}
+.cr figcaption b{display:block;font-size:15px;letter-spacing:.5px}.cr figcaption span{font-size:10px;color:#ffc928}
+.cr figcaption i{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:#e8453c;border:2px solid #fff;font-style:normal;font-weight:800;text-align:center;line-height:22px}
+#zoom{position:fixed;inset:0;background:rgba(10,40,70,.85);display:none;align-items:center;justify-content:center;z-index:50}
+#zoom.on{display:flex}#zoom img{max-width:92vw;max-height:88vh;border-radius:16px;border:4px solid #fff}
+.song{text-align:center;margin:8px 0 10px}
+.song button{font:inherit;font-weight:700;background:#e8453c;color:#fff;border:0;border-radius:999px;padding:12px 18px;box-shadow:0 5px 0 #a82a22;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<span class="float" style="left:6%;top:12%">⚽</span><span class="float" style="right:7%;top:30%;animation-delay:2s">⭐</span>
+<span class="float" style="left:10%;top:62%;animation-delay:4s">🏆</span><span class="float" style="right:9%;top:78%;animation-delay:1s">⚽</span>
+
+<main class="wrap">
+
+<section class="card" id="tarjeta">
+  <h1><span style="color:#17598a">G</span><span style="color:#e8453c">O</span><span style="color:#ff7a3d">O</span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#ball"/></svg><span style="color:#2fae6b">O</span><span style="color:#8e44ad">L</span></h1>
+  <p class="sub">¡Se viene el gran partido!</p>
+  <p class="hint">👇 Toca la pelota para patear</p>
+
+  <div class="pitch" id="pitch">
+    <div class="sun"></div>
+    <div class="goalpost"></div>
+    <div class="striker" id="striker"></div>
+    <button id="ball1" type="button" aria-label="Patear la pelota"><svg viewBox="0 0 100 100"><use href="#ball"/></svg></button>
+    <div id="rays"></div>
+    <div id="gooal">¡GOOOOL!</div>
+  </div>
+  <p class="score">Goles de Ernesto: <b id="goles">0</b></p>
+
+  <div class="cromos" id="cromos">
+    <figure class="cr cr1"><img src="foto.jpg" alt="Ernesto con su camiseta" width="300" height="375"><figcaption><b>ERNESTO</b><i>6</i></figcaption></figure>
+    <figure class="cr cr2"><img src="cara.jpg" alt="Ernesto estilo anime" width="280" height="495"></figure>
+    <figure class="cr cr3"><img src="patada.jpg" alt="Ernesto pateando" width="280" height="476"></figure>
+  </div>
+  <p class="hint">Toca un cromo para verlo más grande</p>
+  <div class="song"><button id="cplay" type="button">🎵 Escuchar la canción de Ernesto</button><audio id="caud" src="cancion.mp3" preload="none"></audio></div>
+
+  <p class="lead">Estás invitado a celebrar el cumpleaños número <b>6</b> de <b>Ernesto</b></p>
+  <p class="when">Sábado 23 de enero de 2027, 18:00</p>
+  <p class="where">Casa Ernesto</p>
+  <p class="addr">Doctora Eloísa Díaz 6191</p>
+  <p class="cta">¡Con todo en la cancha y a celebrar!</p>
+</section>
+
+<section class="card c2" id="cuenta">
+  <h2>Falta muy poco</h2>
+  <div class="count" aria-live="off">
+    <div><strong id="d">--</strong><span>días</span></div>
+    <div><strong id="h">--</strong><span>horas</span></div>
+    <div><strong id="m">--</strong><span>minutos</span></div>
+  </div>
+  <p class="muted" id="countmsg">Falta muy poco para celebrar juntos. ¡Te esperamos!</p>
+  <p style="margin-top:14px">
+    <a class="btn alt" id="cal" target="_blank" rel="noopener">📅 Agregar al calendario</a>
+    <a class="btn alt" id="map" target="_blank" rel="noopener">📍 Ver mapa</a>
+  </p>
+</section>
+
+<section class="card c3" id="penales">
+  <h2>Tanda de penales</h2>
+  <p class="hint" style="margin-top:-4px">Elige dónde patear. ¡Que no te ataje el arquero!</p>
+  <div class="goal" id="goal">
+    <div class="keeper" id="keeper"></div>
+    <div class="pball" id="pball"><svg viewBox="0 0 100 100"><use href="#ball"/></svg></div>
+    <div class="zones" id="zones">
+      <button type="button" data-z="0">Izquierda</button>
+      <button type="button" data-z="1">Centro</button>
+      <button type="button" data-z="2">Derecha</button>
+    </div>
+  </div>
+  <div class="grass"></div>
+  <p class="score" style="margin-top:12px">Goles <b id="pgol">0</b> · Tiros <b id="ptir">0</b>/5</p>
+  <p class="out" id="pout">¡Tú primero!</p>
+  <button class="btn red" id="preset" type="button" style="display:none">Jugar otra vez</button>
+</section>
+
+<section class="card c4" id="confirmacion">
+  <h2>¿Vienes?</h2>
+  <input class="field" id="nombre" placeholder="Tu nombre" autocomplete="name">
+  <input class="field" id="acomp" type="number" min="0" max="10" inputmode="numeric" placeholder="¿Cuántos van contigo? (opcional)">
+  <input class="field" id="nota" placeholder="Alergias o algo que debamos saber (opcional)">
+  <div style="margin-top:8px">
+    <button class="btn green" id="si" type="button" aria-pressed="false">⚽ Asistiré</button>
+    <button class="btn alt" id="no" type="button" aria-pressed="false">No podré</button>
+  </div>
+  <p class="out" id="rsvpout"></p>
+  <p class="muted">Al elegir, se abre WhatsApp con tu respuesta lista para enviar.</p>
+</section>
+
+<section class="card c5" id="playlist">
+  <h2>Playlist del cumple</h2>
+  <div class="pl"><div class="disc"></div><div><b>Música para la celebración</b><small>Escúchala antes de llegar</small></div></div>
+  <a class="btn" id="plink" target="_blank" rel="noopener">🎵 Abrir playlist</a>
+  <p class="muted" style="margin-top:14px">¿Qué canción no puede faltar?</p>
+  <input class="field" id="cancion" placeholder="Canción y artista">
+  <button class="btn alt" id="sugerir" type="button">Sugerir canción</button>
+  <p class="out" id="sugout"></p>
+</section>
+
+<footer>Ernesto · 6 años · 23 de enero de 2027</footer>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ball" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="46" fill="#fff" stroke="#17598a" stroke-width="5"/>
+      <polygon points="50,33 66,45 60,64 40,64 34,45" fill="#17598a"/>
+      <g fill="#17598a">
+        <polygon points="50,4 62,12 50,20 38,12"/><polygon points="93,38 94,52 84,58 80,44"/>
+        <polygon points="7,38 20,44 16,58 6,52"/><polygon points="26,86 38,78 50,84 44,96"/>
+        <polygon points="74,86 56,96 50,84 62,78"/>
+      </g>
+      <g stroke="#17598a" stroke-width="4" stroke-linecap="round"><path d="M50 20V33M66 45L80 44M34 45L20 44M60 64L62 78M40 64L38 78"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<script>
+/* ===== Datos editables ===== */
+const EVENTO = {
+  nombre: "Cumpleaños número 6 de Ernesto",
+  inicio: "2027-01-23T18:00:00-03:00",
+  fin:    "2027-01-23T21:00:00-03:00",
+  lugar:  "Casa Ernesto, Doctora Eloísa Díaz 6191",
+  whatsapp: "56977622130",
+  playlist: "https://open.spotify.com/playlist/4jH7YYEkt6JKJoIoayHimu"
+};
+const $ = id => document.getElementById(id);
+
+/* ===== Jugadores (personajes originales) ===== */
+let kidN = 0;
+function kid(o){
+  const id = "k" + (kidN++), D = "rgba(0,0,0,.14)";
+  const back = {
+    spiky:`<path d="M20 34 L16 14 L27 20 L28 4 L38 14 L45 1 L52 14 L62 4 L63 20 L74 14 L70 34Z" fill="${o.hair}"/>`,
+    round:`<path d="M19 36 Q17 4 45 4 Q73 4 71 36 Z" fill="${o.hair}"/>`,
+    long:`<path d="M17 62 Q12 6 45 5 Q78 6 73 62 L64 40 L26 40Z" fill="${o.hair}"/>`,
+    mohawk:`<path d="M37 18 Q36 0 45 0 Q54 0 53 18Z" fill="${o.hair}"/>`
+  }[o.style];
+  const front = {
+    spiky:`<path d="M24 33 L26 15 L35 24 L38 10 L45 22 L52 10 L55 24 L64 15 L66 33 Q58 22 45 28 Q32 22 24 33Z" fill="${o.hair}"/><path d="M33 22 L38 12 L41 22Z M52 22 L55 12 L58 22Z" fill="${o.hl}" opacity=".55"/>`,
+    round:`<path d="M23 36 Q22 10 45 10 Q68 10 67 36 Q60 22 52 25 Q46 17 38 25 Q28 22 23 36Z" fill="${o.hair}"/><path d="M30 17 Q40 11 50 14" stroke="${o.hl}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>`,
+    long:`<path d="M22 40 Q20 10 45 10 Q70 10 68 40 Q62 24 54 26 Q48 18 40 26 Q28 24 22 40Z" fill="${o.hair}"/><path d="M29 18 Q40 11 52 14" stroke="${o.hl}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".6"/>`,
+    mohawk:`<path d="M24 34 Q24 17 45 17 Q66 17 66 34 Q56 24 45 27 Q34 24 24 34Z" fill="${o.hair}"/><path d="M40 14 Q42 5 45 4" stroke="${o.hl}" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>`
+  }[o.style];
+  const rleg = `<g ${o.kick?'transform="rotate(-42 49 90)"':''}>
+    <rect x="46" y="90" width="10" height="22" rx="4" fill="${o.skin}"/><rect x="46" y="90" width="4" height="22" rx="2" fill="${D}"/>
+    <rect x="45.5" y="106" width="11" height="15" rx="4" fill="${o.sock}"/><rect x="45.5" y="109" width="11" height="3" fill="#fff" opacity=".85"/>
+    <path d="M42 125 Q42 119 50 119 L62 121 Q66 125 62 128 L44 128Z" fill="#222"/><rect x="43" y="127" width="19" height="2.4" rx="1" fill="#fff"/>
+    <path d="M52 121 l5 1 M51 123.5 l6 1" stroke="#fff" stroke-width="1" opacity=".8"/></g>`;
+  return `<svg viewBox="0 0 90 140" aria-hidden="true">
+  <defs>
+   <linearGradient id="${id}j" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".28"/></linearGradient>
+   <radialGradient id="${id}e" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="${o.eyeL}"/><stop offset="1" stop-color="${o.eye}"/></radialGradient>
+  </defs>
+  <ellipse cx="45" cy="134" rx="26" ry="4.5" fill="rgba(15,66,104,.28)"/>
+  ${back}
+  <rect x="33" y="90" width="10" height="22" rx="4" fill="${o.skin}"/><rect x="33" y="90" width="4" height="22" rx="2" fill="${D}"/>
+  <rect x="32.5" y="106" width="11" height="15" rx="4" fill="${o.sock}"/><rect x="32.5" y="109" width="11" height="3" fill="#fff" opacity=".85"/>
+  <path d="M28 125 Q28 119 36 119 L48 121 Q52 125 48 128 L30 128Z" fill="#222"/><rect x="29" y="127" width="19" height="2.4" rx="1" fill="#fff"/>
+  <path d="M38 121 l5 1 M37 123.5 l6 1" stroke="#fff" stroke-width="1" opacity=".8"/>
+  ${rleg}
+  <rect x="30" y="78" width="30" height="18" rx="6" fill="${o.shorts}"/><rect x="30" y="78" width="30" height="18" rx="6" fill="url(#${id}j)"/>
+  <rect x="58" y="80" width="2.5" height="14" rx="1" fill="${o.trim}"/><rect x="29.5" y="80" width="2.5" height="14" rx="1" fill="${o.trim}"/>
+  <rect x="14" y="48" width="11" height="26" rx="5" fill="${o.skin}" transform="rotate(10 19 50)"/>
+  <rect x="65" y="48" width="11" height="26" rx="5" fill="${o.skin}" transform="rotate(-10 70 50)"/>
+  <circle cx="16" cy="75" r="5" fill="${o.skin}"/><circle cx="74" cy="75" r="5" fill="${o.skin}"/>
+  <rect x="24" y="44" width="42" height="40" rx="13" fill="${o.jersey}"/>
+  <rect x="24" y="44" width="42" height="40" rx="13" fill="url(#${id}j)"/>
+  <rect x="24" y="60" width="42" height="5" fill="${o.trim}" opacity=".85"/>
+  <ellipse cx="17" cy="48" rx="8" ry="7" fill="${o.jersey}"/><ellipse cx="73" cy="48" rx="8" ry="7" fill="${o.jersey}"/>
+  <rect x="10" y="50" width="13" height="3" fill="${o.trim}" transform="rotate(10 17 50)"/><rect x="67" y="50" width="13" height="3" fill="${o.trim}" transform="rotate(-10 73 50)"/>
+  <path d="M36 44 L45 55 L54 44Z" fill="${o.skin}"/><path d="M36 44 L45 55 L54 44" fill="none" stroke="${o.trim}" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="45" y="80" text-anchor="middle" font-family="Bowlby One,sans-serif" font-size="14" fill="#fff" stroke="rgba(0,0,0,.3)" stroke-width=".7">${o.num}</text>
+  <rect x="39" y="38" width="12" height="9" rx="4" fill="${o.skin}"/>
+  <circle cx="26" cy="31" r="4" fill="${o.skin}"/><circle cx="64" cy="31" r="4" fill="${o.skin}"/>
+  <ellipse cx="45" cy="29" rx="19" ry="20" fill="${o.skin}"/>
+  <ellipse cx="45" cy="29" rx="19" ry="20" fill="url(#${id}j)" opacity=".5"/>
+  ${front}
+  <g class="eyes">
+    <ellipse cx="36" cy="33" rx="5" ry="6" fill="#fff"/><ellipse cx="54" cy="33" rx="5" ry="6" fill="#fff"/>
+    <ellipse cx="36.4" cy="33.6" rx="3.6" ry="5" fill="url(#${id}e)"/><ellipse cx="54.4" cy="33.6" rx="3.6" ry="5" fill="url(#${id}e)"/>
+    <ellipse cx="36.4" cy="34" rx="1.8" ry="2.6" fill="#111"/><ellipse cx="54.4" cy="34" rx="1.8" ry="2.6" fill="#111"/>
+    <circle cx="35" cy="31" r="1.7" fill="#fff"/><circle cx="53" cy="31" r="1.7" fill="#fff"/>
+    <circle cx="38" cy="36.5" r=".8" fill="#fff"/><circle cx="56" cy="36.5" r=".8" fill="#fff"/>
+    <path d="M30.5 29 Q36 25.5 41.5 29" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M48.5 29 Q54 25.5 59.5 29" stroke="#1a1a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M31 24 Q36 21 41 23.5 M49 23.5 Q54 21 59 24" stroke="${o.hair}" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M45 37 l-1.2 3 h2.4" stroke="rgba(120,60,30,.55)" stroke-width="1" fill="none"/>
+  <path d="M38 42 Q45 51 52 42 Q45 44.5 38 42Z" fill="#fff" stroke="#7a2e1f" stroke-width="1.3" stroke-linejoin="round"/>
+  <path d="M41 46.5 Q45 49.5 49 46.5 Q45 45 41 46.5Z" fill="#e8665f"/>
+  <ellipse cx="29.5" cy="40" rx="4" ry="2.4" fill="#ff7b7b" opacity=".4"/><ellipse cx="60.5" cy="40" rx="4" ry="2.4" fill="#ff7b7b" opacity=".4"/>
+</svg>`;
+}
+const P = {
+  ernesto:{skin:"#f1c27d",hair:"#2b1b12",hl:"#7a5030",eye:"#3b2616",eyeL:"#a8743c",style:"spiky",jersey:"#17598a",trim:"#ffc928",shorts:"#fff",sock:"#17598a",num:"6"},
+  a:{skin:"#8d5524",hair:"#111",hl:"#555",eye:"#15351f",eyeL:"#4fc07a",style:"round",jersey:"#e8453c",trim:"#fff",shorts:"#222",sock:"#e8453c",num:"7"},
+  b:{skin:"#ffdbac",hair:"#d4772c",hl:"#ffc27a",eye:"#0f3f66",eyeL:"#5cc3ff",style:"mohawk",jersey:"#2fae6b",trim:"#fff",shorts:"#fff",sock:"#2fae6b",num:"9"},
+  c:{skin:"#c68642",hair:"#4a2c17",hl:"#9a6a3c",eye:"#5a1b2e",eyeL:"#ff7aa8",style:"long",jersey:"#ffc928",trim:"#17598a",shorts:"#17598a",sock:"#ffc928",num:"11"},
+  d:{skin:"#f1c27d",hair:"#7a3fb0",hl:"#c79bff",eye:"#4a1f6b",eyeL:"#d2a0ff",style:"spiky",jersey:"#8e44ad",trim:"#fff",shorts:"#222",sock:"#8e44ad",num:"3"}
+};
+const FRASES = ["¡Pásala!","¡Vamos Ernesto!","¡A celebrar!","¡Golazo!","¡Yo la atajo!","¡Feliz cumple!","¡Hay torta!"];
+const order = ["a","b","ernesto","c","d"];
+
+$("striker").innerHTML = kid({...P.ernesto, kick:true});
+
+/* ===== Confeti ===== */
+const cv = $("fx"), cx = cv.getContext("2d"); let parts = [], raf = 0;
+function fit(){ cv.width = innerWidth; cv.height = innerHeight; }
+addEventListener("resize", fit); fit();
+function boom(x,y,n=60){
+  const cols = ["#e8453c","#ff7a3d","#ffc928","#2fae6b","#2aa3df","#8e44ad","#fff"];
+  for(let i=0;i<n;i++){
+    const a = Math.random()*Math.PI*2, v = 3+Math.random()*7;
+    parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-4,g:.22,s:5+Math.random()*6,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:cols[i%cols.length],l:90+Math.random()*40});
+  }
+  if(!raf) loop();
+}
+function loop(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  parts = parts.filter(p => p.l-- > 0);
+  parts.forEach(p => {
+    p.vy += p.g; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+    cx.save(); cx.translate(p.x,p.y); cx.rotate(p.r); cx.globalAlpha = Math.min(1,p.l/30);
+    cx.fillStyle = p.c; cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); cx.restore();
+  });
+  raf = parts.length ? requestAnimationFrame(loop) : 0;
+}
+
+/* ===== Patada principal ===== */
+let goles = 0, busy = false;
+$("ball1").addEventListener("click", () => {
+  if(busy) return; busy = true;
+  const ball = $("ball1"), pitch = $("pitch");
+  const dx = pitch.clientWidth - 88 - 60, st = $("striker");
+  st.classList.remove("kick"); void st.offsetWidth; st.classList.add("kick");
+  ball.style.animation = "none";
+  const anim = ball.animate([
+    {transform:"translate(0,0) rotate(0)"},
+    {transform:`translate(${dx*0.55}px,-70px) rotate(360deg)`,offset:.5},
+    {transform:`translate(${dx}px,-26px) rotate(720deg)`}
+  ],{duration:900,easing:"ease-out",fill:"forwards"});
+  anim.onfinish = () => {
+    goles++; $("goles").textContent = goles;
+    const g = $("gooal"), ry = $("rays"); [g,ry].forEach(e => { e.classList.remove("show"); void e.offsetWidth; e.classList.add("show"); });
+    const r = pitch.getBoundingClientRect(); boom(r.left+r.width/2, r.top+r.height*0.35, 90);
+    setTimeout(()=>{ anim.cancel(); ball.style.animation = ""; busy = false; }, 1000);
+  };
+});
+
+/* ===== Cuenta regresiva, calendario, mapa ===== */
+const t0 = new Date(EVENTO.inicio).getTime();
+function tick(){
+  const diff = t0 - Date.now();
+  if(diff <= 0){ ["d","h","m"].forEach(i => $(i).textContent = "0"); $("countmsg").textContent = "¡Es hoy! Que empiece el partido."; return; }
+  const min = Math.floor(diff/60000);
+  $("d").textContent = Math.floor(min/1440); $("h").textContent = Math.floor((min%1440)/60); $("m").textContent = min%60;
+}
+tick(); setInterval(tick, 30000);
+const fmt = s => new Date(s).toISOString().replace(/[-:]|\.\d{3}/g,"");
+$("cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(EVENTO.nombre)
+  + "&dates=" + fmt(EVENTO.inicio) + "/" + fmt(EVENTO.fin) + "&location=" + encodeURIComponent(EVENTO.lugar)
+  + "&details=" + encodeURIComponent("¡Con todo en la cancha y a celebrar!");
+$("map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Doctora Eloísa Díaz 6191, Chile");
+
+/* ===== Penales ===== */
+$("keeper").innerHTML = kid({skin:"#f1c27d",hair:"#1d3b6b",hl:"#5b86c9",eye:"#222",eyeL:"#7a8fb0",style:"round",jersey:"#ff7a3d",trim:"#fff",shorts:"#222",sock:"#ff7a3d",num:"1"});
+let pg = 0, pt = 0, lock = false;
+const POS = ["17%","50%","83%"], DX = [-1,0,1];
+document.querySelectorAll("#zones button").forEach(btn => btn.addEventListener("click", () => {
+  if(lock || pt >= 5) return; lock = true;
+  const z = +btn.dataset.z, k = Math.floor(Math.random()*3);
+  const goal = $("goal"), w = goal.clientWidth, pb = $("pball");
+  const keeper = $("keeper");
+  keeper.style.left = POS[k]; keeper.style.transform = `translateX(-50%) rotate(${DX[k]*35}deg)`;
+  pb.style.transition = "transform .45s ease-out";
+  pb.style.transform = `translate(${DX[z]*w*0.33}px,-${z===1?95:80}px)`;
+  setTimeout(() => {
+    pt++; $("ptir").textContent = pt;
+    const gol = z !== k;
+    if(gol){ pg++; $("pgol").textContent = pg; $("pout").textContent = "¡GOOOOL! 🎉";
+      const r = goal.getBoundingClientRect(); boom(r.left+r.width/2, r.top+40, 70);
+    } else { $("pout").textContent = "¡Atajó el arquero! 🧤"; }
+    if(pt >= 5){
+      $("pout").textContent = (pg>=4 ? "¡Campeón! 🏆 " : pg>=2 ? "¡Buen partido! ⚽ " : "¡A practicar más! 💪 ") + `Marcaste ${pg} de 5.`;
+      $("preset").style.display = "inline-block";
+    }
+    setTimeout(() => {
+      keeper.style.left = "50%"; keeper.style.transform = "translateX(-50%)";
+      pb.style.transition = "none"; pb.style.transform = "translate(0,0)";
+      lock = false;
+    }, 900);
+  }, 500);
+}));
+$("preset").onclick = () => { pg = pt = 0; $("pgol").textContent = 0; $("ptir").textContent = 0; $("pout").textContent = "¡Tú primero!"; $("preset").style.display = "none"; };
+
+/* ===== WhatsApp ===== */
+function wa(texto){ return (EVENTO.whatsapp ? "https://wa.me/" + EVENTO.whatsapp : "https://wa.me/") + "?text=" + encodeURIComponent(texto); }
+function responder(va){
+  const nombre = $("nombre").value.trim();
+  if(!nombre){ $("rsvpout").textContent = "Escribe tu nombre para confirmar."; $("nombre").focus(); return; }
+  $("si").setAttribute("aria-pressed", va); $("no").setAttribute("aria-pressed", !va);
+  const n = parseInt($("acomp").value,10) || 0, nota = $("nota").value.trim();
+  let msg = va
+    ? `¡Hola! Soy ${nombre} y asistiré al cumpleaños de Ernesto el sábado 23 de enero.` + (n ? ` Voy con ${n} persona${n>1?"s":""} más.` : "")
+    : `¡Hola! Soy ${nombre}. Lamentablemente no podré ir al cumpleaños de Ernesto. ¡Que lo pasen genial!`;
+  if(va && nota) msg += ` Dato: ${nota}.`;
+  $("rsvpout").innerHTML = (va ? "¡Genial, te esperamos! 🎉" : "Gracias por avisar.") + ` <a href="${wa(msg)}" target="_blank" rel="noopener">Enviar por WhatsApp</a>`;
+  if(va){ const r = $("si").getBoundingClientRect(); boom(r.left+r.width/2, r.top, 110); }
+}
+$("si").onclick = () => responder(true);
+$("no").onclick = () => responder(false);
+
+/* ===== Playlist ===== */
+const pl = $("plink");
+if(EVENTO.playlist){ pl.href = EVENTO.playlist; } else { pl.removeAttribute("href"); pl.style.opacity = ".5"; pl.textContent = "Playlist próximamente"; }
+$("sugerir").onclick = () => {
+  const c = $("cancion").value.trim();
+  if(!c){ $("cancion").focus(); return; }
+  $("sugout").innerHTML = `<a href="${wa("Para la playlist del cumple de Ernesto sugiero: " + c)}" target="_blank" rel="noopener">Enviar sugerencia por WhatsApp</a>`;
+};
+
+document.querySelectorAll(".cr img").forEach(im=>im.addEventListener("click",()=>{
+  let z=document.getElementById("zoom");
+  if(!z){z=document.createElement("div");z.id="zoom";z.innerHTML="<img alt=''>";z.addEventListener("click",()=>z.classList.remove("on"));document.body.appendChild(z);}
+  z.firstChild.src=im.src;z.classList.add("on");
+}));
+const caud=document.getElementById("caud"),cbtn=document.getElementById("cplay");
+cbtn.addEventListener("click",()=>{ if(caud.paused){caud.play();cbtn.textContent="⏸ Pausar la canción";}else{caud.pause();cbtn.textContent="🎵 Escuchar la canción de Ernesto";} });
+caud.addEventListener("ended",()=>{cbtn.textContent="🎵 Escuchar otra vez";});
+</script>
+</body>
+</html>
