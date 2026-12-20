@@ -123,7 +123,7 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
 .cr1{width:38%;transform:rotate(-3deg)}.cr2{width:30%;transform:rotate(2deg)}.cr3{width:30%;transform:rotate(-2deg)}
 .cr:hover{transform:scale(1.04) rotate(0)}
 .cr figcaption{position:absolute;left:0;right:0;bottom:0;background:#17598a;color:#fff;padding:5px 6px 6px;border-top:3px solid #ffc928;line-height:1.1}
-.cr figcaption b{display:block;font-size:15px;letter-spacing:.5px}.cr figcaption span{font-size:10px;color:#ffc928}
+.cr figcaption b{display:block;font-size:13px;letter-spacing:0;padding-right:30px}.cr figcaption span{font-size:10px;color:#ffc928}
 .cr figcaption i{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:#e8453c;border:2px solid #fff;font-style:normal;font-weight:800;text-align:center;line-height:22px}
 #zoom{position:fixed;inset:0;background:rgba(10,40,70,.85);display:none;align-items:center;justify-content:center;z-index:50}
 #zoom.on{display:flex}#zoom img{max-width:92vw;max-height:88vh;border-radius:16px;border:4px solid #fff}
@@ -329,7 +329,7 @@ const P = {
 const FRASES = ["¡Pásala!","¡Vamos Ernesto!","¡A celebrar!","¡Golazo!","¡Yo la atajo!","¡Feliz cumple!","¡Hay torta!"];
 const order = ["a","b","ernesto","c","d"];
 
-$("striker").innerHTML = kid({...P.ernesto, kick:true});
+$("striker").innerHTML = '<img src="patada.jpg" alt="Ernesto" style="width:88px;display:block;border-radius:12px;border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.35)">';
 
 /* ===== Confeti ===== */
 const cv = $("fx"), cx = cv.getContext("2d"); let parts = [], raf = 0;
