@@ -135,8 +135,8 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
 </head>
 <body>
 <canvas id="fx"></canvas>
-<span class="float" style="left:6%;top:12%">⚽</span><span class="float" style="right:7%;top:30%;animation-delay:2s">⭐</span>
-<span class="float" style="left:10%;top:62%;animation-delay:4s">🏆</span><span class="float" style="right:9%;top:78%;animation-delay:1s">⚽</span>
+<span class="float" style="left:6%;top:12%"><img src="balon.png" alt="" width="34" height="34" style="display:block"></span><span class="float" style="right:7%;top:30%;animation-delay:2s">⭐</span>
+<span class="float" style="left:10%;top:62%;animation-delay:4s">🏆</span><span class="float" style="right:9%;top:78%;animation-delay:1s"><img src="balon.png" alt="" width="34" height="34" style="display:block"></span>
 
 <main class="wrap">
 
@@ -210,7 +210,7 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
   <input class="field" id="acomp" type="number" min="0" max="10" inputmode="numeric" placeholder="¿Cuántos van contigo? (opcional)">
   <input class="field" id="nota" placeholder="Alergias o algo que debamos saber (opcional)">
   <div style="margin-top:8px">
-    <button class="btn green" id="si" type="button" aria-pressed="false">⚽ Asistiré</button>
+    <button class="btn green" id="si" type="button" aria-pressed="false"><img src="balon.png" alt="" width="20" height="20" style="vertical-align:-4px"> Asistiré</button>
     <button class="btn alt" id="no" type="button" aria-pressed="false">No podré</button>
   </div>
   <p class="out" id="rsvpout"></p>
@@ -232,16 +232,7 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <symbol id="ball" viewBox="0 0 100 100">
-      <circle cx="50" cy="50" r="46" fill="#fff" stroke="#17598a" stroke-width="5"/>
-      <polygon points="50,33 66,45 60,64 40,64 34,45" fill="#17598a"/>
-      <g fill="#17598a">
-        <polygon points="50,4 62,12 50,20 38,12"/><polygon points="93,38 94,52 84,58 80,44"/>
-        <polygon points="7,38 20,44 16,58 6,52"/><polygon points="26,86 38,78 50,84 44,96"/>
-        <polygon points="74,86 56,96 50,84 62,78"/>
-      </g>
-      <g stroke="#17598a" stroke-width="4" stroke-linecap="round"><path d="M50 20V33M66 45L80 44M34 45L20 44M60 64L62 78M40 64L38 78"/></g>
-    </symbol>
+    <symbol id="ball" viewBox="0 0 100 100"><image href="balon.png" width="100" height="100"/></symbol>
   </defs>
 </svg>
 
@@ -413,7 +404,7 @@ document.querySelectorAll("#zones button").forEach(btn => btn.addEventListener("
       const r = goal.getBoundingClientRect(); boom(r.left+r.width/2, r.top+40, 70);
     } else { $("pout").textContent = "¡Atajó el arquero! 🧤"; }
     if(pt >= 5){
-      $("pout").textContent = (pg>=4 ? "¡Campeón! 🏆 " : pg>=2 ? "¡Buen partido! ⚽ " : "¡A practicar más! 💪 ") + `Marcaste ${pg} de 5.`;
+      $("pout").textContent = (pg>=4 ? "¡Campeón! 🏆 " : pg>=2 ? "¡Buen partido! " : "¡A practicar más! 💪 ") + `Marcaste ${pg} de 5.`;
       $("preset").style.display = "inline-block";
     }
     setTimeout(() => {
