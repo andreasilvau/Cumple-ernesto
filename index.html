@@ -206,6 +206,9 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
 
 <section class="card c4" id="confirmacion">
   <h2>¿Vienes?</h2>
+  <p class="lead" style="margin:6px 0 14px">Confirma tu participación por WhatsApp e indica <b>cuántas personas vendrán</b>.</p>
+  <a class="btn green" href="https://wa.me/56977622130?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Ernesto%20%F0%9F%8E%89%0ANombre%3A%20%0ACantidad%20de%20personas%20que%20iremos%3A%20" target="_blank" rel="noopener"><img src="balon.png" alt="" width="20" height="20" style="vertical-align:-4px"> Confirmar por WhatsApp</a>
+  <div hidden>
   <input class="field" id="nombre" placeholder="Tu nombre" autocomplete="name">
   <input class="field" id="acomp" type="number" min="0" max="10" inputmode="numeric" placeholder="¿Cuántos van contigo? (opcional)">
   <input class="field" id="nota" placeholder="Alergias o algo que debamos saber (opcional)">
@@ -215,15 +218,18 @@ footer{text-align:center;color:#fff;opacity:.9;font-size:14px}
   </div>
   <p class="out" id="rsvpout"></p>
   <p class="muted">Al elegir, se abre WhatsApp con tu respuesta lista para enviar.</p>
+  </div>
 </section>
 
 <section class="card c5" id="playlist">
   <h2>Playlist del cumple</h2>
   <a class="btn" id="plink" target="_blank" rel="noopener">🎵 Abrir playlist</a>
+  <div hidden>
   <p class="muted" style="margin-top:14px">¿Qué canción no puede faltar?</p>
   <input class="field" id="cancion" placeholder="Canción y artista">
   <button class="btn alt" id="sugerir" type="button">Sugerir canción</button>
   <p class="out" id="sugout"></p>
+  </div>
 </section>
 
 <footer>Ernesto · 6 años · 23 de enero de 2027</footer>
